@@ -5,7 +5,6 @@
 
 An intelligent machine learning application that predicts a user's stress level based on daily lifestyle habits such as sleep, work hours, screen time, exercise, water intake, and daily steps. The application also provides a health score, personalized AI recommendations, interactive analytics, and downloadable health reports.
 
-
 ## 📌 Project Overview
 
 Human Digital Twin Behaviour Prediction AI is a Machine Learning + Streamlit project designed to simulate a user's digital health profile.
@@ -13,7 +12,6 @@ Human Digital Twin Behaviour Prediction AI is a Machine Learning + Streamlit pro
 The application analyzes daily behavioural patterns and predicts stress levels using a trained Machine Learning model.
 
 It also generates:
-
 - 🧠 Stress Prediction
 - ❤️ Health Score
 - ⚠️ Risk Level
